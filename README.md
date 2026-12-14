@@ -2,13 +2,13 @@
 
 Report a pothole, a broken streetlight or a pile of garbage with one photo. CivicLens sorts the report with a vision model, catches duplicates, places it on a live map of your city, and lets the people who live there confirm it, so the issues that matter rise to the top. The mobile app is branded **Jantriva**.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostgreSQL_+_PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/CLIP_on_PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo_(React_Native)-000020?style=flat-square&logo=expo&logoColor=white)
-![React](https://img.shields.io/badge/React_+_Leaflet-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Python](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-python-3776ab.svg)
+![FastAPI](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-fastapi-009688.svg)
+![PostGIS](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-postgresql-postgis-4169e1.svg)
+![PyTorch](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-clip-on-pytorch-ee4c2c.svg)
+![Expo](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-expo-react-native-000020.svg)
+![React](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-react-leaflet-20232a.svg)
+![Supabase](https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@1c6edef705cdcb0ea7f98bac182b9682d5b33094/docs/badges/badge-supabase-auth-3fcf8e.svg)
 
 ## How a report travels
 
