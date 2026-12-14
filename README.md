@@ -1,4 +1,4 @@
-# CivicLens
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/CivicLens@d81ca486ecd3a8c021eea7b666eef4c017300093/docs/logo.svg" alt="CivicLens" width="140"></p>
 
 Report a pothole, a broken streetlight or a pile of garbage with one photo. CivicLens sorts the report with a vision model, catches duplicates, places it on a live map of your city, and lets the people who live there confirm it, so the issues that matter rise to the top. The mobile app is branded **Jantriva**.
 
